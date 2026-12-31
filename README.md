@@ -2,7 +2,7 @@
   <a href="docs/hero.gif">
     <picture>
       <source media="(prefers-reduced-motion: no-preference)" srcset="docs/hero.gif">
-      <img src="docs/hero.png" width="100%" alt="Two simulated drives, Archive and Studio SSD, are selected in Settings. Neither drive is ejected.">
+      <img src="docs/hero.png" width="100%" alt="The pointer selects Archive and Studio SSD in Ripcord. Both simulated drives stay mounted.">
     </picture>
   </a>
 </p>
