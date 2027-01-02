@@ -19,7 +19,7 @@ Ripcord ejects a saved group of external drives from the Mac menu bar.
 
 ## Run it yourself
 
-Use macOS 26 or later and Xcode 26 or later. Keep the matching `BarKit` and `Ripcord` folders side by side. Run these commands inside `Ripcord`.
+Use macOS 26 or later and Xcode 26 or later. Keep [BarKit at c24d6cb](https://github.com/danodoesdesign/BarKit/tree/c24d6cb4e25b39d2818a46be89c76681181ea30e) and `Ripcord` in adjacent folders named `BarKit` and `Ripcord`. Run these commands inside `Ripcord`.
 
 ```sh
 sh scripts/build-local.sh
